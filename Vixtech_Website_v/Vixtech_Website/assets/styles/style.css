@@ -1,0 +1,126 @@
+
+/* ========== Vixtech Design System ========== */
+:root{
+  --primary:#2962FF;
+  --accent:#8e2de2;
+  --bg:#0a0a0f;
+  --card:#11131a;
+  --text:#ffffff;
+  --muted:#a6adbb;
+  --success:#10b981;
+  --warning:#f59e0b;
+  --danger:#ef4444;
+  --radius:18px;
+  --shadow: 0 10px 30px rgba(0,0,0,.4);
+}
+
+/* Reset & Base */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Helvetica,Arial;
+  background: radial-gradient(1200px 800px at 20% -10%, rgba(41,98,255,.2), transparent 60%),
+              radial-gradient(1000px 700px at 110% 10%, rgba(142,45,226,.18), transparent 60%),
+              var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* Global layout */
+.container{width:min(1200px,92%);margin:0 auto}
+.section{padding:72px 0}
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3, minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4, minmax(0,1fr))}
+@media(max-width:920px){.grid-3{grid-template-columns:1fr}.grid-4{grid-template-columns:1fr 1fr}}
+
+/* Navbar */
+.navbar{position:sticky;top:0;z-index:50;background:rgba(10,10,15,.7);backdrop-filter:blur(10px);box-shadow:var(--shadow)}
+.navbar .inner{display:flex;align-items:center;justify-content:space-between;padding: 0}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:70px}
+.brand span img{width: 70%; margin-top: 1rem;}
+/* .brand span{font-weight:800;letter-spacing:.6px} */
+.nav-links{display:flex;gap:18px;align-items:center}
+.nav-links a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:12px}
+.nav-links a:hover{background:rgba(255,255,255,.06)}
+
+/* Buttons */
+.btn{display:inline-block;padding:12px 18px;border-radius:14px;background:linear-gradient(90deg,var(--primary),var(--accent));color:white;text-decoration:none;box-shadow:var(--shadow);transform:translateY(0);transition:transform .2s ease,opacity .2s ease}
+.btn:hover{transform:translateY(-2px);opacity:.95}
+.btn.ghost{display:inline-block;padding:12px 18px;border-radius:14px;background:linear-gradient(90deg,var(--primary),var(--accent));color:white;text-decoration:none;box-shadow:var(--shadow);transform:translateY(0);transition:transform .2s ease,opacity .2s ease}
+.btn.dark{background:#11131a}
+
+/* Hero with parallax */
+.hero{
+  position:relative;min-height:74vh;display:grid;place-items:center;overflow:hidden;
+  background-image:url('../images/logo.png'); background-size:cover;background-attachment: fixed; background-position:center;
+}
+.hero .content{ text-align:center; padding: 24px; }
+.hero h1{font-size: clamp(32px, 4vw, 56px);line-height:1.15;color: var(--text); margin:0 0 12px}
+.hero p{color:var(--muted);max-width:720px;margin:0 auto 22px}
+.parallax-orb{position:fixed;inset:auto; width:200px; height:280px; border-radius:50%; background:radial-gradient(circle at 30% 30%, rgba(12, 30, 121, 0.9), transparent 40%), radial-gradient(circle at 70% 70%, rgba(142,45,226,.8), transparent 80%); filter:blur(8px); opacity: 0.35;}
+.parallax-orb.one{top:10%;left:10%}
+.parallax-orb.two{bottom:12%;right:8%}
+
+/* Cards */
+.card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.08); border-radius:var(--radius); padding:20px; box-shadow:var(--shadow)}
+.card:hover{border-color:rgba(255,255,255,.18)}
+
+/* Feature icons */
+.feature{display:flex;gap:14px;align-items:flex-start}
+.feature .emoji{font-size:24px}
+
+/* Footer */
+.footer{background:#0b0d14;border-top:1px solid rgba(255,255,255,.06);padding:28px 0;color:var(--muted)}
+.footer a{color:var(--text);text-decoration:none}
+
+/* Forms */
+.input, select, textarea{
+  width:100%; padding:12px 14px; background:#0f1220; border:1px solid rgba(255,255,255,.08); color:var(--text);
+  border-radius:14px; outline:none;
+}
+.input:focus, select:focus, textarea:focus{border-color:var(--primary)}
+
+.label{display:block;margin:8px 0 6px;color:#cbd5e1}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:780px){.row{grid-template-columns:1fr}}
+
+/* Boutique */
+.product{display:flex;flex-direction:column;gap:8px}
+.product img{width:100%;border-radius:16px;border:1px solid rgba(255,255,255,.06)}
+.product .title{font-weight:700}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(41,98,255,.15);color:#cfe3ff;font-size:12px}
+
+/* Toast */
+.toast{position:fixed;right:16px;bottom:16px;background:#0f1220;border:1px solid rgba(255,255,255,.12);padding:12px 16px;border-radius:12px;opacity:0;transform:translateY(10px);transition:all .25s ease;z-index:9999}
+.toast.show{opacity:1;transform:translateY(0)}
+
+/* Table */
+.table{width:100%;border-collapse:separate;border-spacing:0 8px}
+.table th{color:#cbd5e1;text-align:left;font-weight:600}
+.table td,.table th{padding:12px 10px}
+.table tr{background:rgba(255,255,255,.03)}
+.table tr td:first-child,.table tr th:first-child{border-top-left-radius:12px;border-bottom-left-radius:12px}
+.table tr td:last-child,.table tr th:last-child{border-top-right-radius:12px;border-bottom-right-radius:12px}
+
+/* Micro-interactions */
+a, button{cursor:pointer}
+a:hover, button:hover{filter:saturate(1.1)}
+
+/* === Mobile Nav Enhancements === */
+#navToggle{display:none}
+@media(max-width:920px){
+  #navToggle{display:inline-flex; align-items:center; justify-content:center; width:42px; height:42px; border-radius:12px; background:#11131a; color: white; border:1px solid rgba(255,255,255,.12)}
+  .nav-links{position:fixed; top:64px; right:12px; left:12px; background:#0f1220; border:1px solid rgba(255,255,255,.12); border-radius:16px; padding:12px; display:none; flex-direction:column}
+  body.open-nav .nav-links{display:flex}
+}
+
+/* === Floating WhatsApp Button === */
+.whatsapp-fab{
+  position:fixed; right:18px; bottom:18px; z-index:999;
+  display:flex; align-items:center; gap:10px;
+  background:#1f9d55; padding:12px 14px; border-radius:999px;
+  color:white; text-decoration:none; box-shadow: var(--shadow);
+}
+.whatsapp-fab img{width:20px;height:20px}

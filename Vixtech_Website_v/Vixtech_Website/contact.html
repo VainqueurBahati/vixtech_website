@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vixtech | Contact</title>
+  <meta name="description" content="Vixtech — Votre partenaire tout-en-un pour la transformation numérique et l’équipement tech.">
+  <link rel="stylesheet" href="assets/styles/style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container inner">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo.png" alt="Vixtech logo"><span>VIXTECH</span>
+    </a>
+    <button id="navToggle" aria-label="Menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html" >Accueil</a>
+      <a href="services.html" >Services</a>
+      <a href="boutique.html" >Boutique</a>
+      <a href="rendezvous.html" >Rendez-vous</a>
+      <a href="about.html" >À propos</a>
+      <a href="contact.html" style='opacity:1;font-weight:700'>Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <div class="row">
+      <form class="card" action="https://formsubmit.co/vixtech243@gmail.com" method="POST">
+        <label class="label">Nom</label><input class="input" placeholder="Votre nom">
+        <label class="label">Email</label><input class="input" type="email" placeholder="nom@exemple.com">
+        <label class="label">Message</label><textarea class="input" rows="6" placeholder="Expliquez votre besoin..."></textarea>
+        <div style="display:flex;gap:10px;margin-top:10px">
+          <button type="button" class="btn" onclick="toast('Message prêt à être envoyé via votre client mail')">Préparer l’email</button>
+          <a class="btn" target="_blank" rel="noopener" href="https://wa.me/243976741931?text=Bonjour%20Vixtech%2C%20j%27ai%20un%20projet%20%3A">Discuter sur WhatsApp</a>
+          <a class="btn ghost" href="mailto:vixtech243@gmail.com">Ouvrir Gmail</a>
+        </div>
+      </form>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_subject" value="Nouveau message depuis vixtech.cd">
+      <input type="hidden" name="_next" value="https://example.com/merci.html">
+    </form>
+    <div class="card">
+        <h3>Infos</h3>
+        <p>Email : vixtech243@gmail.com</p>
+        <p>WhatsApp : +243 976 741 931</p>
+        <p>Adresse : Goma, Q.Les Volcans, Av.Butembo, en diagonale avec Access-Bank</p>
+        <p>Heures : Lun–Sam, 09:00–18:00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+    <div>© <span id="year"></span> Vixtech • Innovation, Expertise & Technologies</div>
+    <div id="weatherBox">Chargement météo...</div>
+    <div style="display:flex;gap:10px">
+      <a href="#"><img src="assets/icons/facebook.svg" alt="fb"></a>
+      <a href="#"><img src="assets/icons/twitter.svg" alt="tw"></a>
+      <a href="#"><img src="assets/icons/instagram.svg" alt="ig"></a>
+    </div>
+  </div>
+</footer>
+<script src="scripts/main.js"></script>
+<script src="scripts/weather.js"></script>
+
+
+<a class="whatsapp-fab" href="https://wa.me/243976741931?text=Bonjour%20Vixtech%2C%20j%27ai%20une%20question%20depuis%20le%20site%20web." target="_blank" rel="noopener"><img src="assets/icons/instagram.svg" alt="whatsapp" style="filter:invert(1)"><span>WhatsApp</span></a>
+</body></html>

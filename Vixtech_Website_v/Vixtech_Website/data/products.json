@@ -1,0 +1,239 @@
+[
+  {
+    "id": "p1",
+    "title": "Iphone 16 256gb",
+    "price": 1119.99,
+    "tag": "Neuf",
+    "img": "assets/produits/Iphone 16 256gb.jpg",
+    "category": "Apple"
+  },
+  {
+    "id": "p2",
+    "title": "Iphone 11 pro",
+    "price": 269.99,
+    "tag": "Reconditionné",
+    "img": "assets/produits/11pro.jpg",
+    "category": "Apple"
+  },
+  {
+    "id": "p3",
+    "title": "Aquos sense 5G",
+    "price": 59.99,
+    "tag": "Reconditionné",
+    "img": "assets/produits/aquos sense 5G.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "4",
+    "title": "Aquos sense7 128gb",
+    "price": 75,
+    "tag": "Reconditionné",
+    "img": "assets/produits/Aquos sense7 128gb.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p5",
+    "title": "Aquos Wish",
+    "price": 59.99,
+    "tag": "Reconditionné",
+    "img": "assets/produits/Aquos wish 64gb.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p6",
+    "title": "Techno camon 40",
+    "price": 219.99,
+    "tag": "Neuf",
+    "img": "assets/produits/camon40.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p7",
+    "title": "Pixel 7a",
+    "price": 165,
+    "tag": "Reconditionné",
+    "img": "assets/produits/Pixel 7a et 6a.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p8",
+    "title": "sony 64gb",
+    "price": 55,
+    "tag": "Reconditionné",
+    "img": "assets/produits/sony 64gb.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p9",
+    "title": "Digno 64gb",
+    "price": 39.99,
+    "tag": "Reconditionné",
+    "img": "assets/produits/Digno 64gb.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p10",
+    "title": "Omnipod",
+    "price": 30,
+    "tag": "Reconditionné",
+    "img": "assets/produits/Omnipod.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p11",
+    "title": "Redmi 64gb",
+    "price":69.99,
+    "tag": "Reconditionné",
+    "img": "assets/produits/Redmi 64gb.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p12",
+    "title": "wireless mic",
+    "price": 15,
+    "tag": "Neuf",
+    "img": "assets/produits/wireless mic.jpg",
+    "category": "accessoires"
+  },
+  {
+    "id": "p13",
+    "title": "Vivo",
+    "price": 45,
+    "tag": "Reconditionné",
+    "img": "assets/produits/vivo.jpg",
+    "category": "phone"
+  },
+  {
+    "id": "p14",
+    "title": "tondeuse",
+    "price": 17.99,
+    "tag": "Neuf",
+    "img": "assets/produits/tondeuse.jpg",
+    "category": "accessoires"
+  },
+  {
+    "id": "p15",
+    "title": "souris sans fil",
+    "price": 3.99,
+    "tag": "Neuf",
+    "img": "assets/produits/souris.jpg",
+    "category": "accessoires"
+  },
+  {
+    "id": "p16",
+    "title": "smart watch",
+    "price": 17.99,
+    "tag": "Neuf",
+    "img": "assets/produits/smart watch.jpg",
+    "category": "montre"
+  },
+  {
+    "id": "p17",
+    "title": "smart watch + téléphone + airpods",
+    "price": 29.99,
+    "tag": "Neuf",
+    "img": "assets/produits/smart watch + téléphone et airpods.jpg",
+    "category": "montre"
+  },
+  {
+    "id": "p18",
+    "title": "smart watch + micro + radio",
+    "price": 24.99,
+    "tag": "Neuf",
+    "img": "assets/produits/smart watch + micro.jpg",
+    "category": "montre"
+  },
+  {
+    "id": "p19",
+    "title": "packs smart watch",
+    "price": 29.99,
+    "tag": "Neuf",
+    "img": "assets/produits/pack smart watch.jpg",
+    "category": "montre"
+  },
+  {
+    "id": "p20",
+    "title": "super Radio GBL",
+    "price": 75,
+    "tag": "Neuf",
+    "img": "assets/produits/casquettes.jpg",
+    "category": "Radio"
+  },
+  {
+    "id": "p21",
+    "title": "Pixel 6",
+    "price": 155,
+    "tag": "Reconditionné",
+    "img": "assets/produits/Pixel 6.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p22",
+    "title": "Iphone 11",
+    "price": 229.99,
+    "tag": "Reconditionné",
+    "img": "assets/produits/11.jpg",
+    "category": "phone"
+  },
+  {
+    "id": "p23",
+    "title": "Pixel 4",
+    "price": 99.99,
+    "tag": "Reconditionné",
+    "img": "assets/produits/Pixel 4.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p24",
+    "title": "R1",
+    "price": 49.99,
+    "tag": "Reconditionné",
+    "img": "assets/produits/R1.jpg",
+    "category": "smart phone"
+  },
+  {
+    "id": "p25",
+    "title": "Nokia 4G",
+    "price": 15,
+    "tag": "Neuf",
+    "img": "assets/produits/Nokia 4G.jpg",
+    "category": "phone"
+  },
+  {
+    "id": "p26",
+    "title": "Samsung SM",
+    "price": 19.99,
+    "tag": "Neuf",
+    "img": "assets/produits/samsung SM.jpg",
+    "category": "phone"
+  },
+  
+  {
+    "id": "p27",
+    "title": "Pack Démarrage Digital",
+    "price": 199.0,
+    "tag": "Pack Business",
+    "img": "https://images.unsplash.com/photo-1559028012-481c04fa702d?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.8,
+    "stock": 8,
+    "category": "service"
+  },
+  {
+    "id": "p28",
+    "title": "Clavier Mécanique RGB",
+    "price": 29.99,
+    "tag": "Accessoire",
+    "img": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.3,
+    "stock": 25,
+    "category": "peripheral"
+  },
+  {
+    "id": "p29",
+    "title": "Casquette p9",
+    "price": 229.99,
+    "tag": "Neuf",
+    "img": "assets/produits/Casquette p9.jpg",
+    "category": "accessoires"
+  }
+]

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vixtech | Panier</title>
+  <meta name="description" content="Vixtech — Votre partenaire tout-en-un pour la transformation numérique et l’équipement tech.">
+  <link rel="stylesheet" href="assets/styles/style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container inner">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo.png" alt="Vixtech logo"><span>VIXTECH</span>
+    </a>
+    <button id="navToggle" aria-label="Menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html" >Accueil</a>
+      <a href="services.html" >Services</a>
+      <a href="boutique.html" style='opacity:1;font-weight:700'>Boutique</a>
+      <a href="rendezvous.html" >Rendez-vous</a>
+      <a href="about.html" >À propos</a>
+      <a href="contact.html" >Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <div class="container">
+    <h2>Votre Panier</h2>
+    <table class="table" id="cartTable">
+      <thead><tr><th>Produit</th><th>Prix</th><th>Qté</th><th>Total</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div style="display:flex;justify-content:flex-end;gap:12px;align-items:center">
+      <div id="cartTotal" style="font-weight:800"></div>
+      <button id="checkout" class="btn">Passer la commande</button>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  const tb = document.querySelector('#cartTable tbody');
+  const totalEl = document.getElementById('cartTotal');
+  let cart = JSON.parse(localStorage.getItem('vixtech_cart')||'[]');
+  function render(){
+    tb.innerHTML='';
+    let total = 0;
+    cart.forEach((it, idx)=>{
+      const lineTotal = it.price * it.qty;
+      total += lineTotal;
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td>${it.title}</td>
+        <td>${it.price.toFixed(2)} $</td>
+        <td><input type="number" min="1" value="${it.qty}" data-idx="${idx}" style="width:70px" class="input"></td>
+        <td>${lineTotal.toFixed(2)} $</td>
+        <td><button class="btn ghost" data-del="${idx}">Supprimer</button></td>
+      `;
+      tb.appendChild(tr);
+    });
+    totalEl.textContent = 'Total : ' + total.toFixed(2) + ' $';
+    document.querySelectorAll('input[data-idx]').forEach(inp=>{
+      inp.addEventListener('change', ()=>{
+        const i = Number(inp.getAttribute('data-idx'));
+        cart[i].qty = Math.max(1, Number(inp.value||1));
+        save();
+      });
+    });
+    document.querySelectorAll('button[data-del]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const i = Number(btn.getAttribute('data-del'));
+        cart.splice(i,1); save();
+      });
+    });
+  }
+  function save(){ localStorage.setItem('vixtech_cart', JSON.stringify(cart)); render(); }
+  render();
+
+  document.getElementById('checkout').addEventListener('click', ()=>{
+    const subject = encodeURIComponent('Commande Vixtech');
+    const body = encodeURIComponent('Bonjour, je souhaite commander: \n\n' + cart.map(c=>`- ${c.title} x${c.qty} — ${c.price}$`).join('\n'));
+    window.location.href = `mailto:vixtech243@gmail.com?subject=${subject}&body=${body}`;
+  });
+})();
+</script>
+
+
+<footer class="footer">
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+    <div>© <span id="year"></span> Vixtech • Innovation, Expertise & Technologies</div>
+    <div id="weatherBox">Chargement météo...</div>
+    <div style="display:flex;gap:10px">
+      <a href="#"><img src="assets/icons/facebook.svg" alt="fb"></a>
+      <a href="#"><img src="assets/icons/twitter.svg" alt="tw"></a>
+      <a href="#"><img src="assets/icons/instagram.svg" alt="ig"></a>
+    </div>
+  </div>
+</footer>
+<script src="scripts/main.js"></script>
+<script src="scripts/weather.js"></script>
+
+
+<a class="whatsapp-fab" href="https://wa.me/243976741931?text=Bonjour%20Vixtech%2C%20j%27ai%20une%20question%20depuis%20le%20site%20web." target="_blank" rel="noopener"><img src="assets/icons/instagram.svg" alt="whatsapp" style="filter:invert(1)"><span>WhatsApp</span></a>
+</body></html>

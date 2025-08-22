@@ -1,0 +1,17 @@
+<svg width="320" height="80" viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2962FF"/><stop offset="100%" stop-color="#8e2de2"/>
+    </linearGradient>
+  </defs>
+  <rect rx="16" width="320" height="80" fill="#0A0A0F"/>
+  <g transform="translate(16,10)">
+    <path d="M10 55 L35 10 L60 55" stroke="url(#g)" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="35" cy="10" r="4" fill="#2962FF"/>
+    <circle cx="60" cy="55" r="4" fill="#8e2de2"/>
+    <circle cx="10" cy="55" r="4" fill="#8e2de2"/>
+    <path d="M70 20 h12 M82 20 v12 M82 32 h12" stroke="#6EE7F9" stroke-width="2"/>
+  </g>
+  <text x="110" y="50" font-family="Poppins, Arial" font-size="28" fill="white" font-weight="700">Vixtech</text>
+  <text x="110" y="67" font-family="Poppins, Arial" font-size="12" fill="#A6ADBB">Innovation . Expertise . Technologies</text>
+</svg>

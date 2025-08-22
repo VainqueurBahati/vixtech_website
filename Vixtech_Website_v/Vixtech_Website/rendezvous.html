@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vixtech | Rendez-vous</title>
+  <meta name="description" content="Vixtech — Votre partenaire tout-en-un pour la transformation numérique et l’équipement tech.">
+  <link rel="stylesheet" href="assets/styles/style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container inner">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo.png" alt="Vixtech logo"><span>VIXTECH</span>
+    </a>
+    <button id="navToggle" aria-label="Menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html" >Accueil</a>
+      <a href="services.html" >Services</a>
+      <a href="boutique.html" >Boutique</a>
+      <a href="rendezvous.html" style='opacity:1;font-weight:700'>Rendez-vous</a>
+      <a href="about.html" >À propos</a>
+      <a href="contact.html" >Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <div class="container">
+    <h2>Prendre un Rendez-vous</h2>
+    <div class="row">
+      <div id="calendar" class="card"></div>
+      <div class="card">
+        <h3>Créneaux disponibles</h3>
+        <div id="slots" style="margin-top:10px"></div><br>
+        <button id="confirmSlot" class="btn" disabled>Choisissez une date et une heure</button>
+        <p style="opacity:.7;margin-top:10px">👉 Un email de confirmation sera préparé automatiquement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="scripts/rendezvous.js"></script>
+
+
+<footer class="footer">
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+    <div>© <span id="year"></span> Vixtech • Innovation, Expertise & Technologies</div>
+    <div id="weatherBox">Chargement météo...</div>
+    <div style="display:flex;gap:10px">
+      <a href="#"><img src="assets/icons/facebook.svg" alt="fb"></a>
+      <a href="#"><img src="assets/icons/twitter.svg" alt="tw"></a>
+      <a href="#"><img src="assets/icons/instagram.svg" alt="ig"></a>
+    </div>
+  </div>
+</footer>
+<script src="scripts/main.js"></script>
+<script src="scripts/weather.js"></script>
+
+
+<a class="whatsapp-fab" href="https://wa.me/243976741931?text=Bonjour%20Vixtech%2C%20j%27ai%20une%20question%20depuis%20le%20site%20web." target="_blank" rel="noopener"><img src="assets/icons/instagram.svg" alt="whatsapp" style="filter:invert(1)"><span>WhatsApp</span></a>
+</body></html>
